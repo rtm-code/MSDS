@@ -1,6 +1,6 @@
 ---
 title: "Week 3 Project"
-author: "Anonymized for Project Submission"
+author: "Ryan Mullen"
 date: "2023-09-12"
 output:
   pdf_document: default
