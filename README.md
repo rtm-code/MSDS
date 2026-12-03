@@ -12,3 +12,6 @@ This is a repository of some of the projects and assignments that I completed du
 ## To Do and Complete
 * Finish uploading the relevant coursework
 * Link each individual course via hyperlinking
+* Remove the vestigial text files
+* OR
+* Use the text files to provide a 1-3 sentence summary of the course
