@@ -7,3 +7,8 @@ This is a repository of some of the projects and assignments that I completed du
 * Supervised Learning
 * Unsupervised Learning
 * Deep Learning
+
+
+## To Do and Complete
+* Finish uploading the relevant coursework
+* Link each individual course via hyperlinking
