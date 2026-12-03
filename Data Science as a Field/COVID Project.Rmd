@@ -1,6 +1,6 @@
 ---
 title: "COVID Project"
-author: "Anonymized for Project Submission"
+author: "Ryan Mullen"
 date: "October 6, 2023"
 output: pdf_document
 ---
