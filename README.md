@@ -22,9 +22,4 @@ This is a repository of some of the projects and assignments that I completed du
 * [Introduction to Unsupervised Learning](https://www.colorado.edu/program/data-science/coursera/curriculum/dtsa5510)
 
 
-## To Do and Complete
-* Finish uploading the relevant coursework --> Complete
-* Link each individual course via hyperlinking --> Hyperlinking complete
-* Remove the vestigial text files
-* OR
-* Use the text files to provide a 1-3 sentence summary of the course
+
