@@ -23,7 +23,7 @@ This is a repository of some of the projects and assignments that I completed du
 
 
 ## To Do and Complete
-* Finish uploading the relevant coursework
+* Finish uploading the relevant coursework --> Complete
 * Link each individual course via hyperlinking --> Hyperlinking complete
 * Remove the vestigial text files
 * OR
